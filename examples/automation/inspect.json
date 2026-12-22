@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "package": "org.example.demo",
+  "enabled": false,
+  "dailyAt": "08:00",
+  "zone": "Asia/Taipei",
+  "steps": [
+    {"op": "wait", "target": ["Example", "示例"], "ms": 2500},
+    {"op": "if", "target": ["Details", "详情"],
+      "then": [{"op": "click", "target": ["Details", "详情"], "expect": ["Information", "信息"]}],
+      "else": [{"op": "expect", "target": ["Example", "示例"]}]
+    }
+  ]
+}
